@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="132" viewBox="0 0 160 132">
+  <title>An oscilloscope</title>
+  <defs>
+    <linearGradient id="shell" x2="0.5" y2="1">
+      <stop stop-color="#395383"/><stop offset="1" stop-color="#172745"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".6" y2="1">
+      <stop stop-color="#fffef0"/><stop offset="1" stop-color="#afdae5"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".2" y2="1">
+      <stop stop-color="#ffdf81"/><stop offset="1" stop-color="#ff7951"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#12233f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M37 33V17q0-9 10-9h49q9 0 9 9v16" fill="none" stroke="#317fa1" stroke-width="8"/>
+    <path d="M20 111v7h20v-7m62 0v7h20v-7" fill="#39789e"/>
+    <rect x="7" y="24" width="130" height="88" rx="12" fill="#387fa9"/>
+    <rect x="7" y="24" width="124" height="83" rx="12" fill="url(#shell)"/>
+    <rect x="15" y="32" width="79" height="66" rx="9" fill="#072b40" stroke="#609fb9" stroke-width="2.5"/>
+    <path d="M20 48h69M20 65h69M20 82h69M37 37v56M54 37v56M71 37v56" stroke="#245469" stroke-width="1.5"/>
+    <path d="M21 66h10l6-10 10 25 12-38 10 29 6-6h13" stroke="#6ff3db" stroke-width="4" fill="none"/>
+    <circle cx="112" cy="47" r="11" fill="url(#gold)"/>
+    <path d="m112 47 5-6" stroke-width="3"/>
+    <circle cx="112" cy="75" r="8" fill="url(#paper)"/>
+    <path d="M105 94h14" stroke="#6bdeef" stroke-width="4"/>
+  </g>
+</svg>

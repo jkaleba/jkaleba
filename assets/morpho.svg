@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="132" viewBox="0 0 160 132">
+  <title>Dendritic branches on a chip</title>
+  <defs>
+    <linearGradient id="shell" x2="0.5" y2="1">
+      <stop stop-color="#395383"/><stop offset="1" stop-color="#172745"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".2" y2="1">
+      <stop stop-color="#ffdf81"/><stop offset="1" stop-color="#ff7951"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#12233f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <g fill="none">
+      <path d="M26 33H10m16 15H10m16 15H10m16 15H10m16 15H10M48 20V6m20 14V6m20 14V6m20 14V6M48 112v14m20-14v14m20-14v14m20-14v14M113 33h16m-16 15h16m-16 15h16m-16 15h16m-16 15h16" stroke="#317fa1" stroke-width="6" transform="translate(0 -1)"/>
+      <rect x="22" y="16" width="97" height="100" rx="14" fill="#4485ab"/>
+      <rect x="22" y="13" width="97" height="98" rx="14" fill="url(#shell)"/>
+      <rect x="29" y="20" width="83" height="84" rx="9" stroke="#5888a7" stroke-width="1.5"/>
+      <path d="M70 85V68L49 53V40L40 32M49 40l11-9M49 53l-11 6M70 68l20-15V40l-9-9M90 40l10-9M90 53l11 6M70 85 51 75l-11 9M51 75l-8-7m27 17 20-10 11 9M90 75l8-7" stroke="#66e5e4" stroke-width="3.5"/>
+      <path d="M70 96V85" stroke="#ffba59"/>
+      <circle cx="70" cy="85" r="8" fill="url(#gold)" stroke-width="2"/>
+      <path d="M40 32h.2M60 31h.2M81 31h.2M100 31h.2M38 59h.2M101 59h.2M40 84h.2M101 84h.2" stroke="#ffe096" stroke-width="6"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="132" viewBox="0 0 160 132">
+  <title>Two phones exchanging messages</title>
+  <defs>
+    <linearGradient id="shell" x2="0.5" y2="1">
+      <stop stop-color="#395383"/><stop offset="1" stop-color="#172745"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0.65" y2="1">
+      <stop stop-color="#b8fff6"/><stop offset=".48" stop-color="#58dbde"/><stop offset="1" stop-color="#2687cb"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".6" y2="1">
+      <stop stop-color="#fffef0"/><stop offset="1" stop-color="#afdae5"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".2" y2="1">
+      <stop stop-color="#ffdf81"/><stop offset="1" stop-color="#ff7951"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#12233f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(9 42) skewY(-12)">
+      <rect x="5" y="3" width="48" height="84" rx="9" fill="#4886ad"/>
+      <rect width="48" height="84" rx="9" fill="url(#shell)"/>
+      <rect x="4" y="5" width="40" height="72" rx="6" fill="url(#glass)" stroke-width="2"/>
+      <path d="M17 6h14m-13 65h12"/>
+      <path d="M6 48 42 17V9L6 40Z" fill="#fff" opacity=".22" stroke="none"/>
+      <path d="M16 26h34q5 0 5 5v14q0 5-5 5H30l-9 7v-7h-5q-5 0-5-5V31q0-5 5-5Z" fill="url(#paper)"/>
+      <path d="M20 35h25m-25 7h15" stroke-width="3" stroke="#397899"/>
+    </g>
+    <g transform="translate(85 9) skewY(12)">
+      <rect x="-5" y="4" width="48" height="84" rx="9" fill="#4886ad"/>
+      <rect width="48" height="84" rx="9" fill="url(#shell)"/>
+      <rect x="4" y="5" width="40" height="72" rx="6" fill="#225787" stroke-width="2"/>
+      <path d="M17 6h14m-13 65h12"/>
+      <path d="M-5 20h34q5 0 5 5v14q0 5-5 5h-3v7l-10-7H-5q-5 0-5-5V25q0-5 5-5Z" fill="url(#gold)"/>
+      <path d="M2 32h.2m10 0h.2m10 0h.2" stroke-width="5"/>
+    </g>
+    <path d="M47 12q14 0 20 12M48 22q6 0 9 6m14 65q3 10 14 12M61 96q4 15 21 19" fill="none" stroke="#22b1c0" stroke-width="4"/>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="132" viewBox="0 0 160 132">
+  <title>A folded trail map of the Tatras</title>
+  <defs>
+    <linearGradient id="glass" x2="0.65" y2="1">
+      <stop stop-color="#b8fff6"/><stop offset=".48" stop-color="#58dbde"/><stop offset="1" stop-color="#2687cb"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".6" y2="1">
+      <stop stop-color="#fffef0"/><stop offset="1" stop-color="#afdae5"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".2" y2="1">
+      <stop stop-color="#ffdf81"/><stop offset="1" stop-color="#ff7951"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#12233f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="m6 57 43-16 42 13 40-12 5 64-43 16-45-14-42 14Z" fill="url(#paper)"/>
+    <path d="m49 43 42 13 2 64-45-14Z" fill="#84c7cf" stroke="none"/>
+    <path d="m11 88 17-11 20 8 19 13 25-6 39-12m-5-23-23 23-10 4-24-9-21-19-26 8" stroke="#3399aa" stroke-width="2" fill="none"/>
+    <path d="m49 42-1 65m43-51 2 64" stroke-width="2"/>
+    <path d="m14 72 26-40 12 13 19-33 38 62-34-5-17 10-19-12Z" fill="url(#glass)"/>
+    <path d="m71 14 4 54 32 5Z" fill="#336c9d" stroke="none"/>
+    <path d="m52 45-10 16M30 47l10-15 12 13-9 5-6-5-5 5ZM55 40l16-28 18 29-11-3-7 9-7-10Z" fill="#f3fffe" stroke-width="2.8"/>
+    <path d="M22 104Q23 88 43 93T68 91t21 7 28-14" stroke="#1b4770" stroke-dasharray="4 6" fill="none" stroke-width="3.5"/>
+    <circle cx="22" cy="104" r="5" fill="#ffb951"/>
+    <path d="M114 85C106 74 94 61 94 49a20 20 0 0 1 40 0c0 12-12 25-20 36Z" fill="url(#gold)"/>
+    <circle cx="114" cy="49" r="7" fill="#fff5ce"/>
+  </g>
+</svg>

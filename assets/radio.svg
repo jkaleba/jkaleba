@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="118" viewBox="0 0 112 118">
+  <title>Handheld radio</title>
+  <defs>
+    <linearGradient id="shell" x2="0.5" y2="1">
+      <stop stop-color="#395383"/><stop offset="1" stop-color="#172745"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0.65" y2="1">
+      <stop stop-color="#b8fff6"/><stop offset=".48" stop-color="#58dbde"/><stop offset="1" stop-color="#2687cb"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".2" y2="1">
+      <stop stop-color="#ffdf81"/><stop offset="1" stop-color="#ff7951"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#12233f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-12 60 60)">
+      <rect x="34" y="6" width="9" height="46" rx="4" fill="url(#shell)"/>
+      <rect x="31" y="30" width="15" height="16" rx="3" fill="#287dae"/>
+      <rect x="62" y="31" width="19" height="15" rx="4" fill="url(#gold)"/>
+      <rect x="24" y="52" width="11" height="24" rx="4" fill="#ff9352"/>
+      <rect x="30" y="40" width="57" height="72" rx="9" fill="url(#shell)"/>
+      <rect x="30" y="40" width="51" height="72" rx="9" fill="#4484ad"/>
+      <rect x="35" y="46" width="41" height="54" rx="6" fill="url(#shell)"/>
+      <rect x="40" y="52" width="31" height="19" rx="3" fill="url(#glass)"/>
+      <path d="M47 64v-3m6 3v-6m6 6v-8" stroke-width="3"/>
+      <path d="M45 79h21M45 86h21M45 93h21" stroke="#90c4da" stroke-width="3"/>
+      <path d="M40 106h11" stroke="#ffce6b"/>
+    </g>
+    <path d="M49 10a24 24 0 0 1 11 14M57 3a36 36 0 0 1 13 17" stroke="#25b6ca" stroke-width="5" fill="none"/>
+  </g>
+</svg>
